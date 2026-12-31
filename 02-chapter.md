@@ -292,6 +292,10 @@ Odseky 12 až 14 upravujú úverové a ručiteľské vzťahy subjektov verejnej 
 
 Odsek 15 upravuje osobitný, prísne kontrolovaný režim koncesných zmlúv — subjekt verejnej správy (opäť s výnimkou obcí, vyšších územných celkov a nimi zriadených organizácií) môže uzatvoriť koncesnú zmluvu nad zákonom stanovenú hodnotovú hranicu len s predchádzajúcim súhlasom vlády, pričom súčasťou materiálu na rokovanie vlády musí byť záväzné stanovisko ministerstva financií z hľadiska dôsledkov koncesie na vykazovanie dlhu verejnej správy podľa jednotnej metodiky Európskej únie — ide o reakciu na prax, keď koncesné a podobné partnerstvá verejného a súkromného sektora (PPP projekty) môžu predstavovať skryté zadlžovanie štátu mimo štandardného rozpočtového procesu, ak nie sú správne štatisticky vykázané. Napokon odsek 16 podmieňuje poskytnutie verejných prostriedkov osobám, ktoré nie sú subjektmi verejnej správy a ktoré majú povinnosť zápisu do registra partnerov verejného sektora, samotným zápisom v tomto registri — ide o transpozíciu protikorupčného mechanizmu zákona o registri partnerov verejného sektora, ktorého účelom je zabezpečiť transparentnosť vlastníckej a riadiacej štruktúry osôb prijímajúcich verejné zdroje nad zákonom stanovenú hranicu.
 
+**Získanie príspevku a hospodárnosť jeho použitia.** Odvolací súd vypustil zo skutkovej vety odkaz na ods. 1 a 3. Pre kvalifikáciu konania založeného na falšovanej prílohe nebolo rozhodujúce, ako sa príspevok neskôr použil. Stav dokazovania o účelnosti a hospodárnosti však zohľadnil pri ukladaní trestu aj rozhodovaní o náhrade škody.
+
+*NS SR, rozsudok zo dňa 13. 4. 2021, [2To/7/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=175656), ECLI:SK:NSSR:2021:9516100170.1.*
+
 ### § 19a
 
 **Doslovné znenie:**
