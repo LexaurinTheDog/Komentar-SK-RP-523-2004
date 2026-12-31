@@ -338,6 +338,10 @@ Odsek 14 upravuje premlčacie, respektíve prekluzívne lehoty na uloženie sank
 
 Odsek 16 napokon rieši súbeh sankcií podľa tohto zákona so sankciami podľa osobitných predpisov pri porušeniach podľa písmen a) až i) — sankcie podľa tohto zákona sa uložia len vtedy, ak za to isté konanie neukladá sankcie osobitný predpis, čím sa predchádza dvojitému postihu toho istého protiprávneho konania podľa dvoch rôznych právnych predpisov.
 
+**Predpoklad osobitného postupu.** Pri skúmaní právomoci vo veci nároku ministerstva súd výslovne vylúčil postup podľa ods. 9 v znení účinnom v čase činu, lebo v posudzovanej veci nedošlo k porušeniu finančnej disciplíny podľa ods. 1. Možnosť uplatniť nárok odvodil od súkromnoprávnej fázy poskytovania príspevku.
+
+*NS SR, rozsudok zo dňa 13. 4. 2021, [2To/7/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=175656), ECLI:SK:NSSR:2021:9516100170.1.*
+
 ### § 32
 
 **Doslovné znenie:**
